@@ -1,0 +1,7 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "My Personal Blog"
+theme = "hugo-coder"
+
+[params]
+  ShowReadingTime = true
